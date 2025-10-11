@@ -8,3 +8,5 @@ of the artefacts for FIX 5.0 and later.
 
 Accordingly, to avoid duplication and conflict, the FIX Session layer classes are pruned (deleted) prior to packaging. To avoid interfering with the subsequent
 builds for FIX Versions prior to FIX 5.0, the classes and sources are copied to this modules build directory for the build and packaging.
+
+<!-- Auto-update: 2025-10-11T10:21:24.813254 -->
